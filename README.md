@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: f114db32c8f49bbd4c4c544cd9de808d_6ce1419e6b1f11f1a99c5254007bceed
-    ReservedCode1: M2x4VkVik14bRRskEYIomNQEonefqIOMKXplOi9oz6q29gzQz8PHRxXtl5VKIy0ZH5Qwu+fIa96JEcnEWyfoOWO0klI6nrpPpzG2ppzK5/E+ED8OUAHogGPjn52z6Gjw6OhUgBYIGO7sJqy9lx1iJSAE8cB04gN6gcb5/d1v284Vp2BuU0gntq/FNGw=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: f114db32c8f49bbd4c4c544cd9de808d_6ce1419e6b1f11f1a99c5254007bceed
-    ReservedCode2: M2x4VkVik14bRRskEYIomNQEonefqIOMKXplOi9oz6q29gzQz8PHRxXtl5VKIy0ZH5Qwu+fIa96JEcnEWyfoOWO0klI6nrpPpzG2ppzK5/E+ED8OUAHogGPjn52z6Gjw6OhUgBYIGO7sJqy9lx1iJSAE8cB04gN6gcb5/d1v284Vp2BuU0gntq/FNGw=
----
-
 # 帝国CMS 7.5 PHP 8 兼容性升级
 
 将帝国CMS 7.5 全面升级到 PHP 8.x 的兼容性修改方案，覆盖 15 类问题、200+ 个文件。
@@ -67,4 +56,3 @@ AIGC:
 - `mysqli_query($link, $sql)` 参数顺序与 mysql 相反
 - `$classid == 0` 等宽松比较在 PHP 8 中语义变化，关键逻辑加 `(int)` 转型
 - `e/class/t_functions.php` 中模板标签的 create_function 嵌套调用容易遗漏
-*（内容由AI生成，仅供参考）*
