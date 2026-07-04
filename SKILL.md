@@ -1,8 +1,16 @@
 ---
-name: "empirecms7.5-php8-upgrade"
+name: "empirecms7.5-upgrade-php8.x"
 description: "帝国CMS 7.5 升级到 PHP 8 兼容性修改清单。当用户需要将帝国CMS 7.5 升级到 PHP 8、修复 PHP 8 致命错误、或从 PHP 7.x 迁移到 PHP 8 时调用。"
 version: "1.0.2"
 author: "智慧半岛"
+license: MIT
+allowed-tools:
+  - Read
+  - Grep
+  - Glob
+  - Shell
+  - Edit
+  - Write
 ---
 
 # 帝国CMS 7.5 PHP 8 兼容性升级技能

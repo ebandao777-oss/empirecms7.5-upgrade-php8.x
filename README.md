@@ -11,7 +11,7 @@
 ## 文件结构
 
 ```
-empirecms7-php8-upgrade/
+empirecms7.5-upgrade-php8.x/
 ├── SKILL.md     # 主技能文件（执行流程、修改模板、约束规则）
 └── README.md    # 本文件
 ```
